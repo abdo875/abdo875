@@ -1,6 +1,6 @@
 <h1 align="center">Abdelrahman Mostafa</h1>
 <p align="center">
-  <strong>AI Engineer</strong> — Multi-Agent Systems, RAG Pipelines &amp; Edge LLM Compression
+  <strong>AI Engineer</strong> — Building Multi-Agent Systems, RAG Pipelines &amp; Compressed Edge LLMs
 </p>
 
 <p align="center">
@@ -15,50 +15,52 @@
   </a>
 </p>
 
----
-
-<img align="right" src="assets/header.gif" width="280" alt="Abdelrahman Mostafa" />
-
-### What I Build
-
-- **Agentic AI & RAG:** Multi-agent workflows in **LangGraph** and **LangChain**, MCP tool servers, and tenant-isolated **FAISS** retrieval.
-- **Edge LLM Compression:** Pruning (**WANDA**, **SparseGPT**) and quantization (**AWQ**, **GPTQ**, **GGUF**) across `Llama-3.2`, `Qwen3`, and `Phi-4-mini`.
-- **Production Backends & Cloud:** Low-latency APIs with **FastAPI**, **PostgreSQL**, **Neo4j**, **Docker**, and **AWS** (2x Certified).
-- **Contact:** [abdomostafa13571234@gmail.com](mailto:abdomostafa13571234@gmail.com) • [LinkedIn](https://www.linkedin.com/in/abdelrahman-mostafa-8aa787274)
-
-<br clear="right" />
-
----
-
-### Featured Projects
-
-- **[EdgeCompress](https://github.com/MahmoudOsama20/EdgeCompress)** • [Hugging Face (`EdgeCompress01`)](https://huggingface.co/EdgeCompress01)  
-  Quantized and pruned `Llama-3.2-3B`, `Qwen3-4B`, and `Phi-4-mini` across 9 benchmarks (`AWQ 4-bit` retained `59.14%` vs `61.72%` baseline on `14,042` MMLU samples); published `44` compressed models.
-
-- **[Omerta.ai](https://github.com/abo7adeed/Omerta.ai)**  
-  AML & fraud investigation platform with a `4-agent` LangGraph forensic engine, MCP tool servers, `6` rolling velocity windows (`5m–30d`), `PostgreSQL 16`, and `Neo4j 5.26`.
-
-- **[NileConnect](https://github.com/abdo875/NileConnect_AI_Contact_Center)**  
-  Autonomous Arabic voice AI (`Vonage` + `Whisper large-v3-turbo`) and multi-tenant RAG (`Groq LPU <500ms` inference + `FAISS` + `PostgreSQL`).
-
-- **[AgentForge](https://github.com/abdo875/Multi-Agent-Research-Assistant)**  
-  Cyclic LangGraph Supervisor-Critic research assistant with parallel workers, Pydantic validation, `vLLM` serving, and `17` passing `Pytest` checks.
-
-> Explore more code in [All GitHub Repositories](https://github.com/abdo875?tab=repositories).
+<table>
+  <tr>
+    <td width="64%" valign="top">
+      <h3>What I Build</h3>
+      <ul>
+        <li><strong>Agentic AI &amp; RAG:</strong> Multi-agent workflows in <strong>LangGraph</strong> &amp; <strong>LangChain</strong>, MCP tool servers, and tenant-isolated <strong>FAISS</strong> retrieval.</li>
+        <li><strong>Edge LLM Compression:</strong> Pruning (<strong>WANDA, SparseGPT</strong>) and quantization (<strong>AWQ, GPTQ, GGUF</strong>) across Llama-3.2, Qwen3 &amp; Phi-4-mini.</li>
+        <li><strong>Production Backends &amp; Cloud:</strong> Low-latency APIs with <strong>FastAPI</strong>, <strong>PostgreSQL</strong>, <strong>Neo4j</strong>, <strong>Docker</strong>, and <strong>AWS</strong> (2x Certified).</li>
+      </ul>
+      <p>
+        📫 <strong>Contact:</strong> <a href="mailto:abdomostafa13571234@gmail.com">abdomostafa13571234@gmail.com</a> &nbsp;•&nbsp;
+        <a href="https://www.linkedin.com/in/abdelrahman-mostafa-8aa787274">LinkedIn</a>
+      </p>
+    </td>
+    <td width="36%" align="center" valign="middle">
+      <img src="assets/header.gif" width="320" alt="Abdelrahman Mostafa" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### Experience & Credentials
+### 🚀 Featured Projects
 
-- **AI Engineer Intern — Variiance** *(Nov 2026 – Present)*: Developing Python LLM & agentic workflow solutions, model evaluations, and API integrations.
+| Project | Summary &amp; Verified Metrics | Links |
+| :--- | :--- | :--- |
+| **EdgeCompress** | Quantized &amp; pruned `Llama-3.2-3B`, `Qwen3-4B`, and `Phi-4-mini` across 9 benchmarks (`AWQ 4-bit` retained `59.14%` vs `61.72%` baseline on `14,042` MMLU samples); published `44` models. | [GitHub](https://github.com/MahmoudOsama20/EdgeCompress) • [Hugging Face](https://huggingface.co/EdgeCompress01) |
+| **Omerta.ai** | AML &amp; fraud investigation platform with a `4-agent` LangGraph forensic engine, MCP tool servers, `6` rolling velocity windows (`5m–30d`), `PostgreSQL 16`, and `Neo4j 5.26`. | [GitHub](https://github.com/abo7adeed/Omerta.ai) |
+| **NileConnect** | Autonomous Arabic voice AI (`Vonage` + `Whisper large-v3-turbo`) &amp; multi-tenant RAG (`Groq LPU <500ms` inference + `FAISS` + `PostgreSQL`). | [GitHub](https://github.com/abdo875/NileConnect_AI_Contact_Center) |
+| **AgentForge** | Cyclic LangGraph Supervisor-Critic research assistant with parallel workers, Pydantic validation, `vLLM` serving, and `17` passing `Pytest` checks. | [GitHub](https://github.com/abdo875/Multi-Agent-Research-Assistant) |
+
+> 📂 **More Code:** [All GitHub Repositories](https://github.com/abdo875?tab=repositories)
+
+---
+
+### 💼 Experience &amp; Credentials
+
+- **AI Engineer Intern — Variiance** *(Nov 2026 – Present)*: Developing Python LLM &amp; agentic workflow solutions, model evaluations, and API integrations.
 - **AI Engineer Intern — Fixed Misr (FEDIS)** *(Oct – Nov 2026)*: Built LangGraph multi-agent forensic workflows and data pipelines for **Omerta.ai**.
 - **AI / Agentic AI Intern — Fixed Solutions** *(Aug – Sep 2026)*: Built **NileConnect** (LLM agents, RAG, Vonage Voice AI, and FastAPI backend).
-- **Data Analyst Intern — Ertekaa** *(Jun – Sep 2026)*: Analyzed company datasets in Python & Excel and delivered Power BI dashboards.
-- **Certifications:** **AWS Certified AI Practitioner** • **AWS Certified Cloud Practitioner**
+- **Data Analyst Intern — Ertekaa** *(Jun – Sep 2026)*: Analyzed company datasets in Python &amp; Excel and delivered Power BI dashboards.
+- **Certifications:** **AWS Certified AI Practitioner** &nbsp;•&nbsp; **AWS Certified Cloud Practitioner**
 
 ---
 
-### Core Tech Stack
+### 🛠️ Core Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
