@@ -1,101 +1,119 @@
-<h1 align="center">Hi 👋, I'm Abdelrahman Mostafa</h1>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abdo875&label=Profile%20views&color=0e75b6&style=flat" alt="abdo875" /> </p>
-<table style="width:100%; border-collapse: collapse; border: 0; table-layout: fixed;">
-<tr style="border: 0;">
+<div align="center">
 
-<!-- LEFT SIDE -->
-<td style="
-    width:65%; 
-    vertical-align: top; 
-    padding: 25px; 
-    border-right: 2px solid white; 
-    border-left: none; 
-    border-top: none; 
-    border-bottom: none;
-    box-sizing: border-box;
-">
+# Abdelrahman Mostafa
 
-<h3>AI Engineer crafting intelligent solutions — from Egypt to the world 🇪🇬🌍</h3>
+**AI Engineer • Agentic AI • LLMs • MLOps & Cloud**
 
-### 🌱 I’m currently learning  
-- Natural Language Processing (NLP) 🧠💬  
-- Computer Vision (CV) 👁️📸  
-- Large Language Models (LLMs) 🤖📚  
-- DevOps & CI/CD (Docker, Jenkins, Kubernetes) 🛠️🚀  
+📍 Cairo, Egypt &nbsp;|&nbsp; 🎓 B.Sc. Computer Science, Helwan University (GPA: 3.58/4.00 — Excellent with Honors)
 
-### 💬 Ask me about  
-- Machine Learning, Python, PyTorch, TensorFlow 🤖🔥  
-- Node.js, Express, MySQL, MongoDB 💻🗄️  
-- Flask / FastAPI, Streamlit ⚡🎨  
-- DevOps: Docker, Jenkins, Ansible, AWS, Prometheus 🛠️  
-- LLMs & Generative AI 🧠✨  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-mostafa-8aa787274)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdomostafa13571234@gmail.com)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/abdomostafamohammed)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/abdelrahman-mostafa)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/abdomostafa1357123)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/abdomostafa13571)
 
-### 📫 Contact  
-📧 **abdomostafa13571234@gmail.com**  
-📞 **+20 1110179537**
+![Profile Views](https://komarev.com/ghpvc/?username=abdo875&label=Profile%20Views&color=0A66C2&style=flat-square)
 
-</td>
-
-<!-- RIGHT SIDE -->
-<td style="
-    width:35%; 
-    text-align:center; 
-    padding: 25px; 
-    border: none;
-    box-sizing: border-box;
-">
-  <img src="https://raw.githubusercontent.com/abdo875/abdo875/main/assets/header.gif"
-       width="350"
-       style="border-radius:10px;" />
-</td>
-
-</tr>
-</table>
+</div>
 
 ---
 
-### 👨‍💻 All of my projects  
-🔗 https://drive.google.com/file/d/16x_hLPJ3R9wBcY6QZaTWxkOwiXRLKqMD/view?usp=sharing  
+## 👨‍💻 About Me
+
+I am an **AI Engineer** focused on building production-ready **Large Language Model (LLM)** applications, **multi-agent workflows**, and **scalable MLOps pipelines**. With hands-on industry experience across AI engineering and data analytics, I specialize in turning complex AI research—from **RAG and LangGraph agents** to **LLM quantization and pruning**—into reliable, API-driven software systems.
+
+- 🧠 **Core Focus:** Agentic AI, LLMs, RAG, Semantic Search, Multimodal AI, and Model Compression
+- ☁️ **Cloud & MLOps:** AWS Certified (AI Practitioner & Cloud Practitioner), Docker, Kubernetes, Terraform, CI/CD
+- 📫 **Reach me:** [abdomostafa13571234@gmail.com](mailto:abdomostafa13571234@gmail.com) &nbsp;|&nbsp; `+20 1110179537`
 
 ---
 
-### 📄 Know about my experiences  
-🔗 https://drive.google.com/file/d/11A19wLnpVq0e5cqBsQhxuI5e7z9HSvCy/view?usp=sharing  
+## 💼 Experience
+
+| Role | Organization | Period | Key Highlights |
+| :--- | :--- | :--- | :--- |
+| **AI Engineer Intern** | **Variiance** | Nov 2026 – Present | Developing AI solutions with Python, LLMs, and agentic workflows; handling data preparation, model evaluation, and API integration. |
+| **AI Engineer Intern** | **Fixed Misr (FEDIS)** | Oct 2026 – Nov 2026 | Contributed to **Omerta.ai** (AML & fraud investigation platform); designed multi-agent workflows in **LangGraph** and data pipelines (`FastAPI`, `React`, `PostgreSQL`, `Neo4j`). |
+| **AI / Agentic AI Intern** | **Fixed Solutions** | Aug 2026 – Sep 2026 | Built **NileConnect** (Agentic AI Contact Center) using LLMs, AI agents, RAG, and `FastAPI` to route queries across databases and web search. |
+| **Data Analyst Intern** | **Ertekaa** | Jun 2026 – Sep 2026 | Cleaned, transformed, and analyzed company datasets in Python and Excel; built interactive **Power BI** dashboards. |
 
 ---
 
-### ⚡ Fun fact  
-I once built an AI agent that generates book Q&A and translates summaries into Arabic 🚀
+## 🚀 Featured Projects
+
+### 🔹 EdgeCompress — LLM Compression for Edge AI *(Graduation Project)*
+- Compressed Large Language Models for resource-constrained edge devices using **quantization** and **pruning** techniques.
+- Benchmarked compressed models across **memory footprint, inference latency, and accuracy degradation** using the **Hugging Face** ecosystem.
+
+### 🔹 Omerta.ai — Agentic AI Platform for Financial Crime Detection
+- Anti-Money Laundering (AML) and fraud investigation platform built on a secure banking core (`FastAPI`, `React`, `PostgreSQL`, `Neo4j`).
+- Designed the **LangGraph multi-agent workflow** orchestrating automated financial crime investigations.
+
+### 🔹 NileConnect — Agentic AI Contact Center
+- Built an intelligent contact center powered by **LLMs, AI agents, and RAG** that dynamically routes user queries between internal databases and live web search via a **FastAPI** backend.
+
+> 📂 More work: [Project Portfolio](https://drive.google.com/file/d/16x_hLPJ3R9wBcY6QZaTWxkOwiXRLKqMD/view?usp=sharing) &nbsp;•&nbsp; [Experience Overview](https://drive.google.com/file/d/11A19wLnpVq0e5cqBsQhxuI5e7z9HSvCy/view?usp=sharing)
 
 ---
 
-## 🌐 Connect with me  
-<p align="center">
-<a href="https://linkedin.com/in/abdelrahman-mostafa-mohamed-8aa787274" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="40" width="50" />
-</a>
-<a href="https://stackoverflow.com/users/22377487" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" height="40" width="50" />
-</a>
-<a href="https://kaggle.com/abdomostafamohammed" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" height="40" width="50" />
-</a>
-<a href="https://www.hackerrank.com/abdomostafa13571" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" height="40" width="50" />
-</a>
-<a href="https://codeforces.com/profile/abdomostafa1357123" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" height="40" width="50" />
-</a>
-<a href="https://www.leetcode.com/abdelrahman-mostafa" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="40" width="50" />
-</a>
-</p>
+## 🛠️ Tech Stack
+
+**AI, ML & Deep Learning**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**LLMs & Agentic AI**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-0A66C2?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0A66C2?style=flat-square)
+![Vector DBs](https://img.shields.io/badge/Vector%20Databases-0A66C2?style=flat-square)
+![Semantic Search](https://img.shields.io/badge/Semantic%20Search-0A66C2?style=flat-square)
+![Multimodal AI](https://img.shields.io/badge/Multimodal%20AI-0A66C2?style=flat-square)
+
+**Backend, Data & Databases**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+
+**MLOps, DevOps & Cloud**  
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+> **AWS Services:** SageMaker, Bedrock, EC2, S3, IAM, VPC, Lambda, API Gateway, CloudWatch, Load Balancing, Auto Scaling
 
 ---
 
-## 🛠️ Languages and Tools  
-<p align="center">
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## 🏆 Certifications, Training & Activities
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abdo875&show_icons=true&locale=en" alt="abdo875" />
-</p>
+- **Certifications:** AWS Certified AI Practitioner &nbsp;•&nbsp; AWS Certified Cloud Practitioner
+- **Competitions:** Participant — *NASA Space Apps Challenge (2024)*: Planet Classification Project
+- **Specialized Training:**
+  - *Hire Ready* — NTI (Agentic AI Program)
+  - *AI Internship* — NTI
+  - *Huawei / NTI* — HCIA-AI Course
+  - *DevOps Engineer* — DEPI
+  - *AWS Machine Learning Engineer* — DEPI
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=abdo875&show_icons=true&hide_rank=true&hide_border=true&theme=transparent&title_color=0A66C2&icon_color=0A66C2" alt="Abdelrahman Mostafa GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdo875&layout=compact&hide_border=true&theme=transparent&title_color=0A66C2" alt="Top Languages" />
+</div>
